@@ -3,7 +3,7 @@
 - 🔍 MA Communication Sciences and Multimedia + Multiple dev and technology courses
 - ⚡ I have extensive experience with JS, TS, React in complex Web Applications
 - 🌱 Interested in Data Visualisation, built some projects with D3 and SVG
-- 🌱 In personal full stack projects I have used MERN, then Remix and Next.js
+- 🌱 In personal full stack projects I have used MERN, then Remix, and FARM
 - 💡 Competent in Python with ML foundations and an interest in NLP, CV and GenAI
 - 📹 Experienced with Video Player Apps, Web Video, Studio Workflows, Media Libraries
 - 📚 I enjoy reading, languages, music, video, photography and walking

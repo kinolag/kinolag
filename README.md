@@ -6,6 +6,7 @@
 - 🌱 In personal full stack projects I have used MERN, then Remix, and FARM
 - 💡 Competent in Python with ML foundations and an interest in NLP, CV and GenAI
 - 📹 Experienced with Video Player Apps, Web Video, Studio Workflows, Media Libraries
+- 🎛 MMus Studio Composition
 - 📚 I enjoy reading, languages, music, video, photography and walking
 - ➕ I managed a studio team in London. Also a qualified basketball coach 🏀
 <p>

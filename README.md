@@ -1,12 +1,13 @@
 ## Welcome 👋 to my profile:
 - ℹ️ I am a Developer living in London, and a continuous learner
-- 🔍 MA Communication Sciences and Multimedia + Multiple dev and technology courses
+- 🔍 MA Communication Sciences and Multimedia
+- 🎛 MMus Studio Composition
+- ✨ Master in Big Data Analytics & Artificial Intelligence for Society (_in progress_)
 - ⚡ I have extensive experience with JS, TS, React in complex Web Applications
+- 💡 Competent in Python with ML foundations and an interest in NLP, CV and GenAI
 - 🌱 Interested in Data Visualisation, built some projects with D3 and SVG
 - 🌱 In personal full stack projects I have used MERN, then Remix, and FARM
-- 💡 Competent in Python with ML foundations and an interest in NLP, CV and GenAI
 - 📹 Experienced with Video Player Apps, Web Video, Studio Workflows, Media Libraries
-- 🎛 MMus Studio Composition
 - 📚 I enjoy reading, languages, music, video, photography and walking
 - ➕ I managed a studio team in London. Also a qualified basketball coach 🏀
 <p>

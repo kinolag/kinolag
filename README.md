@@ -2,14 +2,14 @@
 - ℹ️ I am a Developer living in London, and a continuous learner
 - 🔍 MA Communication Sciences and Multimedia
 - 🎛 MMus Studio Composition
-- ✨ Master in Big Data Analytics & Artificial Intelligence for Society (_in progress_)
-- ⚡ I have extensive experience with JS, TS, React in complex Web Applications
+- ✨ Master in Big Data Analytics & Artificial Intelligence for Society (in progress)
+- ⚡ I have experience with JS, TS, React in complex Web Applications
 - 💡 Competent in Python with ML foundations and an interest in NLP, CV and GenAI
 - 🌱 Interested in Data Visualisation, built some projects with D3 and SVG
 - 🌱 In personal full stack projects I have used MERN, then Remix, and FARM
 - 📹 Experienced with Video Player Apps, Web Video, Studio Workflows, Media Libraries
 - 📚 I enjoy reading, languages, music, video, photography and walking
-- ➕ I managed a studio team in London. Also a qualified basketball coach 🏀
+- ➕ I managed a studio team in London.
 <p>
     <a href="https://www.codewars.com/users/tekami" target="_blank" rel="noreferrer">
         <img src="https://www.codewars.com/users/tekami/badges/micro" alt="codewars profile"/>
